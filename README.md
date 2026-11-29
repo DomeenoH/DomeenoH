@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>什么叫忍者？学会忍耐的人就叫忍者。 —— 《哔哩哔哩》</i>
+  <i>使生如夏花之绚烂，死如秋叶之静美。 —— 泰戈尔（郑振铎译） 《飞鸟集》</i>
   <!-- QUOTE:END -->
 </div>
 
