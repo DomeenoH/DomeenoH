@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>死亡不属于工人阶级！ —— 弗拉基米尔·伊里奇·列宁 《列宁全集》</i>
+  <i>春水碧于天，画船听雨眠。 —— 韦庄 《菩萨蛮·人人尽说江南好》</i>
   <!-- QUOTE:END -->
 </div>
 
