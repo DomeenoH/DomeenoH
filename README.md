@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>春水碧于天，画船听雨眠。 —— 韦庄 《菩萨蛮·人人尽说江南好》</i>
+  <i>什么都无法舍弃的人，什么都无法改变。 —— 阿尔敏 《进击的巨人》</i>
   <!-- QUOTE:END -->
 </div>
 
