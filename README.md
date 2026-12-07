@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>什么都无法舍弃的人，什么都无法改变。 —— 阿尔敏 《进击的巨人》</i>
+  <i>会当凌绝顶，一览众山小。 —— 杜甫 《望岳》</i>
   <!-- QUOTE:END -->
 </div>
 
