@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>会当凌绝顶，一览众山小。 —— 杜甫 《望岳》</i>
+  <i>今天不想做，所以才要做 —— 《春上村树》</i>
   <!-- QUOTE:END -->
 </div>
 
