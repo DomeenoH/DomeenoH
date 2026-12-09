@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>今天不想做，所以才要做 —— 《春上村树》</i>
+  <i>多一份真诚，少一点猜忌，人们的心灵将得到净化。 —— 雷欧幻像 《查理九世》</i>
   <!-- QUOTE:END -->
 </div>
 
