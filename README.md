@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>思悠悠，恨悠悠，恨到归时方始休。 —— 白居易 《长相思·汴水流》</i>
+  <i>是个男人就要对自己的人生负责 —— 《麻辣教师》</i>
   <!-- QUOTE:END -->
 </div>
 
