@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>是个男人就要对自己的人生负责 —— 《麻辣教师》</i>
+  <i>春心莫共花争发，一寸相思一寸灰！ —— 李商隐 《无题·飒飒东风细雨来》</i>
   <!-- QUOTE:END -->
 </div>
 
