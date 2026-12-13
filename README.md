@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>春心莫共花争发，一寸相思一寸灰！ —— 李商隐 《无题·飒飒东风细雨来》</i>
+  <i>奇怪的是，当他死去，所有人才开始爱他。 —— 崔雪莉 《哲学》</i>
   <!-- QUOTE:END -->
 </div>
 
