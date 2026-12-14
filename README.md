@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>奇怪的是，当他死去，所有人才开始爱他。 —— 崔雪莉 《哲学》</i>
+  <i>求你，保护那孩子，消除灾厄，抹除祸事。哪怕…那是我自己… —— 《食灵》</i>
   <!-- QUOTE:END -->
 </div>
 
