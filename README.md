@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>求你，保护那孩子，消除灾厄，抹除祸事。哪怕…那是我自己… —— 《食灵》</i>
+  <i>天意怜幽草，人间重晚晴。 —— 李商隐 《晚晴》</i>
   <!-- QUOTE:END -->
 </div>
 
