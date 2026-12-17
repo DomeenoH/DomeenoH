@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>山河远阔，人间烟火，无一是你，无一不是你。 —— 《江海共余生》</i>
+  <i>男人变态有什么错！ —— 《寒蝉鸣泣之时》</i>
   <!-- QUOTE:END -->
 </div>
 
