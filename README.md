@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>男人变态有什么错！ —— 《寒蝉鸣泣之时》</i>
+  <i>春赏百花秋望月，夏沐凉风冬听雪。 —— 黄龙慧开禅师 《《无门关》第十九则》</i>
   <!-- QUOTE:END -->
 </div>
 
