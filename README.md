@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>春赏百花秋望月，夏沐凉风冬听雪。 —— 黄龙慧开禅师 《《无门关》第十九则》</i>
+  <i>宁教我负天下人，休教天下人负我。 —— 曹操 《三国演义》</i>
   <!-- QUOTE:END -->
 </div>
 
