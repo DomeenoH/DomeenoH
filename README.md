@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>宁教我负天下人，休教天下人负我。 —— 曹操 《三国演义》</i>
+  <i>我的金子，只给千寻。 —— 《千与千寻》</i>
   <!-- QUOTE:END -->
 </div>
 
