@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>我的金子，只给千寻。 —— 《千与千寻》</i>
+  <i>我们没有永恒的朋友，也没有永恒的敌人，只有永恒的利益。 —— 《亨利·坦普尔》</i>
   <!-- QUOTE:END -->
 </div>
 
