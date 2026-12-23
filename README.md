@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>歌未竟，东方白。 —— 毛泽东 《贺新郎•读史》</i>
+  <i>踏向还未知的深渊，去寻找诡谲的答案。 —— 南岐 《盗墓笔记·无尽人间》</i>
   <!-- QUOTE:END -->
 </div>
 
