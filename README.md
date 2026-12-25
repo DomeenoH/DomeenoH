@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>孤身一人，去往一个陌生地方，开启一段未知旅程。 —— 《转学路？不，青春纪！》</i>
+  <i>也许正义会迟到，但它永远不会缺席！ —— 《小说》</i>
   <!-- QUOTE:END -->
 </div>
 
