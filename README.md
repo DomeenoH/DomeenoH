@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>也许正义会迟到，但它永远不会缺席！ —— 《小说》</i>
+  <i>以盐水作配菜，糖水做主食，就有种奢侈的感觉呢。 —— 《笨蛋测验召唤兽》</i>
   <!-- QUOTE:END -->
 </div>
 
