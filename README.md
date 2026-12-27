@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>以盐水作配菜，糖水做主食，就有种奢侈的感觉呢。 —— 《笨蛋测验召唤兽》</i>
+  <i>我除了投三分，就什么都没有了… —— 《灌篮高手》</i>
   <!-- QUOTE:END -->
 </div>
 
