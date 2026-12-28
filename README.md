@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>我除了投三分，就什么都没有了… —— 《灌篮高手》</i>
+  <i>巧合是上帝默默操控世界的方式。 —— 爱因斯坦 《佚名》</i>
   <!-- QUOTE:END -->
 </div>
 
