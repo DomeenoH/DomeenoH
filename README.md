@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>天总会亮的，没有太阳也会亮的。 —— 霍达 《穆斯林的葬礼》</i>
+  <i>内心湛然，则无往而不乐。 —— 梁实秋先生 《人生不过如此》</i>
   <!-- QUOTE:END -->
 </div>
 
