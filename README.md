@@ -133,7 +133,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 <div align="center">
   <h3>🤔 Daily Dose</h3>
   <!-- QUOTE:START -->
-  <i>内心湛然，则无往而不乐。 —— 梁实秋先生 《人生不过如此》</i>
+  <i>圣人不死，大盗不止。 —— 庄子及门生（外篇） 《庄子·外篇·胠箧第十》</i>
   <!-- QUOTE:END -->
 </div>
 
